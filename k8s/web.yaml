@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: rohitkotla/shopnova-web:47
+          image: rohitkotla/shopnova-web:48
           imagePullPolicy: Always
           ports:
             - containerPort: 80
