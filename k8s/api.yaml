@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: rohitkotla/shopnova-api:64
+          image: rohitkotla/shopnova-api:65
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
